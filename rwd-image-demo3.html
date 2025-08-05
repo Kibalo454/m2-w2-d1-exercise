@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image Switch at 400px</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      padding: 1rem;
+      text-align: center;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Responsive Eiffel Tower Image</h2>
+
+  <picture>
+    <!-- Use a larger image above 400px -->
+    <source media="(min-width: 401px)" srcset="images/eifel-tower.jpg">
+
+    <!-- Use a smaller image at 400px and below -->
+    <img src="images/eifel-tower-small.jpg" alt="Eiffel Tower">
+  </picture>
+
+  <p>Resize the browser width and the image will change at 400px.</p>
+
+</body>
+</html>
